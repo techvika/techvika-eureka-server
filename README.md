@@ -1,0 +1,1 @@
+# techvika-eureka-server
